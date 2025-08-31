@@ -1,0 +1,7 @@
+dp=("Hello","good",45,90.89,True,92,"Hey")
+integers=(14,76,45,87,34,67,98,23,23,23,23,23)
+integers= integers+(9,)
+print("The tuple with mixed data types:",dp)
+print("The tuple that only has integers:",integers)
+print("The newly formed tuple is:",integers)
+print("The number of times 23 occured is",integers.count(23))
